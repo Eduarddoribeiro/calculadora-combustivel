@@ -1,0 +1,14 @@
+@font-face {
+    font-family: Inter;
+    src: url(assets/fonts/Inter/static/Inter_24pt-Regular.ttf)
+}
+
+@import "tailwindcss";
+
+@theme { 
+    --font-inter: Inter, "sans-serif";
+}
+
+body {
+    font-family: Inter, "sans-serif";
+}
